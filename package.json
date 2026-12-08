@@ -11,10 +11,10 @@
     "android:build": "npm run cap:sync && cd android && ./gradlew assembleDebug"
   },
   "devDependencies": {
-    "@capacitor/android": "^6.0.0",
-    "@capacitor/cli": "^6.0.0",
+    "@capacitor/android": "^6.2.2",
+    "@capacitor/cli": "^9.1.1",
     "@capacitor/core": "^6.0.0",
-    "@capacitor/ios": "^6.0.0",
-    "serve": "^14.2.4"
+    "@capacitor/ios": "^6.2.2",
+    "serve": "^14.2.8"
   }
 }
